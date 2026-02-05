@@ -1326,11 +1326,11 @@
 			]
 		},
 		"DAiFi.sol": {
-			"keccak256": "0x46fd4a8ddba6fee200727afa20ba512a3e6f078877fadc9486b583ac5b729850",
+			"keccak256": "0xccc14a10fb276730ae9d298d3d4aedc2ce501e484c069719dd682ede740a394d",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://a711b214af192c05f4aed684d71ed03c0e66799c32a2d4cb8e53364d462beeae",
-				"dweb:/ipfs/QmVk1geDmTL421djRoog1midgnzHnUuMEhfhNgEUFSnVGc"
+				"bzz-raw://0b90c4ea4d55744796d597df1336fac43d3fd7840f6118c5633d70d23d380db1",
+				"dweb:/ipfs/QmaERywLYQZoRdJfqHeLus4YmTPqXEmfLV2UV9XmyRqs79"
 			]
 		}
 	},

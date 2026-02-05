@@ -18,7 +18,7 @@ Vesting rules (categories 1-4):
 
 ICO rules (Public Sale, 250,000,000 tokens):
 - First 50,000,000 tokens @ 0.20 USDT
-- Next  100,000,000 tokens @ 0.22 USDT
+- Next  100,000,000 tokens @ 0.225 USDT
 - Next  100,000,000 tokens @ 0.25 USDT
 - Sale cap: 60,000,000 USDT total raised
 - Only owner can start/stop ICO
@@ -60,7 +60,7 @@ contract DAiFi is ERC20, Ownable, ReentrancyGuard {
 
     // Prices in USDT with 6 decimals (USDT commonly uses 6)
     uint256 public constant PRICE_TIER1 = 200_000; // 0.20 USDT
-    uint256 public constant PRICE_TIER2 = 220_000; // 0.22 USDT
+    uint256 public constant PRICE_TIER2 = 225_000; // 0.225 USDT
     uint256 public constant PRICE_TIER3 = 250_000; // 0.25 USDT
 
     // ICO hard cap in USDT (6 decimals)
